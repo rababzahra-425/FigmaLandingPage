@@ -1,0 +1,196 @@
+/* WhatWeDo.css */
+.services-section {
+  margin-top: 40px;
+  position: relative;
+  background-color: #ffffff;
+  padding: 6rem 0 8rem;
+  overflow: hidden;
+  width: 100%;
+}
+
+/* Background Curve Panel (Rectangle 2.png) */
+.services-bg-panel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 90%;
+  width: auto;
+  max-width: 93%;
+  z-index: 0;
+  object-fit: fill;
+  pointer-events: none;
+
+}
+
+/* Dashed Outline */
+.services-dashed-circle {
+  position: absolute;
+  right: -100px;
+  bottom: -150px;
+  width: 500px;
+  height: 500px;
+  border: 1.5px dashed #cbd5e1;
+  border-radius: 50%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.services-container {
+  position: relative;
+  z-index: 10;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 2.5rem;
+}
+
+.services-header {
+  text-align: center;
+  margin-bottom: 5rem;
+}
+
+.services-subtitle {
+  font-family: 'Hind Vadodara', sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #331b3b;
+  margin-top: 0;
+  margin-bottom: 0.25rem;
+}
+
+.services-title {
+  font-family: 'Hind Vadodara', sans-serif;
+  font-size: 2.1rem;
+  font-weight: 400;
+  color: #331b3b;
+  margin: 0;
+}
+
+/* Layout showing nav buttons on the left, cards sliding from the right */
+.services-carousel-layout {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  width: 100%;
+}
+
+.services-navigation {
+  display: flex;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+.carousel-nav-btn {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  border: 1.5px solid #cbd5e1;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.prev-btn {
+  color: #cbd5e1;
+  border-color: #e2e8f0;
+}
+
+.next-btn {
+  color: #331b3b;
+  border-color: #331b3b;
+  box-shadow: 0 4px 10px rgba(51, 27, 59, 0.15);
+}
+
+.carousel-nav-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Card track */
+.services-slider-track {
+  display: flex;
+  gap: 2rem;
+  flex: 1;
+  overflow-x: visible;
+  /* allows standard horizontal bleeding */
+}
+
+/* Service Card style */
+.service-card {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  padding: 3rem 2.25rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.04);
+  width: 290px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.08);
+}
+
+/* Icon Box inside card */
+.service-icon-box {
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.75rem;
+}
+
+.service-card-title {
+  font-family: 'Hind Vadodara', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #331b3b;
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+}
+
+.service-card-desc {
+  font-family: 'Hind Vadodara', sans-serif;
+  font-size: 0.85rem;
+  color: #8b8395;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Responsiveness */
+@media (max-width: 992px) {
+  .services-carousel-layout {
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  .services-slider-track {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    padding-bottom: 1rem;
+  }
+
+  .services-bg-panel {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .services-subtitle {
+    font-size: 2.2rem;
+  }
+
+  .services-title {
+    font-size: 1.6rem;
+  }
+}

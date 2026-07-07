@@ -1,0 +1,205 @@
+/* RecentWork.css */
+.portfolio-section {
+  position: relative;
+  background-color: #ffffff;
+  padding: 6rem 0 8rem;
+  overflow: hidden;
+  width: 100%;
+}
+
+/* Background Curve Panel (Rectangle 13.png) */
+.portfolio-bg-panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: auto;
+  max-width: 93%;
+  z-index: 0;
+  object-fit: fill;
+  pointer-events: none;
+}
+
+.portfolio-container {
+  position: relative;
+  z-index: 10;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 2.5rem;
+}
+
+/* Header Column Grid */
+.portfolio-header {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: flex-end;
+  gap: 4rem;
+  margin-bottom: 5rem;
+}
+
+.portfolio-subtitle {
+  font-family: 'Hind Vadodara', sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #331b3b;
+  margin-top: 0;
+  margin-bottom: 0.25rem;
+}
+
+.portfolio-title {
+  font-family: 'Hind Vadodara', sans-serif;
+  font-size: 2.1rem;
+  font-weight: 400;
+  color: #331b3b;
+  margin: 0;
+}
+
+.portfolio-header-desc {
+  font-family: 'Hind Vadodara', sans-serif;
+  font-size: 0.95rem;
+  color: #6b6375;
+  line-height: 1.7;
+  margin: 0;
+  max-width: 460px;
+}
+
+/* Cards Wrapper */
+.portfolio-grid-wrapper {
+  margin-bottom: 3rem;
+  width: 100%;
+}
+
+.portfolio-grid {
+  display: flex;
+  gap: 2rem;
+  width: 100%;
+}
+
+/* Portfolio Card */
+.portfolio-card {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.04);
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.08);
+}
+
+.portfolio-preview-container {
+  aspect-ratio: 1.25;
+  background-color: #f1f5f9;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portfolio-preview-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.portfolio-card-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem;
+}
+
+.portfolio-card-title {
+  font-family: 'Hind Vadodara', sans-serif;
+  font-weight: 700;
+  color: #331b3b;
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.portfolio-card-btn {
+  font-family: 'Hind Vadodara', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: 1.5px solid #cbd5e1;
+  background: transparent;
+  border-radius: 9999px;
+  padding: 0.4rem 1.2rem;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  color: #331b3b;
+}
+
+.portfolio-card-btn:hover {
+  border-color: #331b3b;
+  background-color: #331b3b;
+  color: #ffffff;
+}
+
+/* Navigation Circles */
+.portfolio-carousel-nav {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.portfolio-nav-btn {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  border: 1.5px solid #cbd5e1;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.portfolio-nav-btn.prev {
+  color: #cbd5e1;
+  border-color: #e2e8f0;
+}
+
+.portfolio-nav-btn.next {
+  color: #331b3b;
+  border-color: #331b3b;
+  box-shadow: 0 4px 10px rgba(51, 27, 59, 0.15);
+}
+
+.portfolio-nav-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Responsiveness */
+@media (max-width: 992px) {
+  .portfolio-header {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .portfolio-grid {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .portfolio-bg-panel {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .portfolio-subtitle {
+    font-size: 2.2rem;
+  }
+  
+  .portfolio-title {
+    font-size: 1.6rem;
+  }
+}
