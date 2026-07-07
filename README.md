@@ -1,16 +1,115 @@
-# React + Vite
+# Business Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern and responsive business landing page built using **React** and **Vite**, based on a Figma design. The project demonstrates reusable React components, clean UI implementation, and responsive layouts.
 
-Currently, two official plugins are available:
+## 📸 Preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+> Add a screenshot of the landing page here.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Features
 
-## Expanding the Oxlint configuration
+- Responsive Design
+- Modern UI
+- Component-Based Architecture
+- Clean Folder Structure
+- Reusable Components
+- Fast Development using Vite
+- CSS Styling
+- Mobile-Friendly Navigation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+---
+
+## 🛠️ Technologies Used
+
+- React
+- Vite
+- JavaScript (ES6+)
+- CSS3
+- HTML5
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+│
+├── assets/
+├── components/
+│   ├── Navbar
+│   ├── Hero
+│   ├── WhatWeDo
+│   ├── AboutUs
+│   ├── RecentWork
+│   ├── Testimonials
+│   ├── Footer
+│   └── Underline
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone <repository-url>
+```
+
+Navigate into the project
+
+```bash
+cd project-folder
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the development server
+
+```bash
+npm run dev
+```
+
+Open your browser and visit
+
+```
+http://localhost:5173
+```
+
+---
+
+## 📱 Responsive Design
+
+The website is responsive and optimized for:
+
+- Desktop
+- Tablet
+- Mobile
+
+---
+
+## 🎯 Components
+
+- Navbar
+- Hero Section
+- What We Do
+- About Us
+- Recent Work
+- Testimonials
+- Footer
+
+---
+
+## 📄 License
+
+This project is created for learning.
