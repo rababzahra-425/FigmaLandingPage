@@ -62,29 +62,6 @@ Clone the repository
 git clone <repository-url>
 ```
 
-Navigate into the project
-
-```bash
-cd project-folder
-```
-
-Install dependencies
-
-```bash
-npm install
-```
-
-Run the development server
-
-```bash
-npm run dev
-```
-
-Open your browser and visit
-
-```
-http://localhost:5173
-```
 
 ---
 

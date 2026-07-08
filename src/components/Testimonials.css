@@ -4,7 +4,7 @@
 }
 
 .testimonials-container {
-  max-width: 1140px;
+  max-width: 71.25rem; /* 1140px */
   margin-left: auto;
   margin-right: auto;
 }
@@ -15,14 +15,14 @@
 }
 
 .testimonials-subtitle {
-  font-size: 1.5rem;
+  font-size: clamp(1.5rem, 4vw, 2.25rem); /* Fluid typography */
   font-weight: 800;
   color: #2b1250;
   margin: 0 0 0.25rem;
 }
 
 .testimonials-title {
-  font-size: 1.5rem;
+  font-size: clamp(1.35rem, 3.5vw, 2.25rem); /* Fluid typography */
   font-weight: 600;
   color: #334155;
   margin: 0;
@@ -32,7 +32,7 @@
   display: grid;
   grid-template-columns: 1fr;
   gap: 1.5rem;
-  max-width: 896px; /* equivalent to max-w-4xl */
+  max-width: 56rem; /* 896px */
   margin-left: auto;
   margin-right: auto;
 }
@@ -81,14 +81,6 @@
 @media (min-width: 768px) {
   .testimonials-grid {
     grid-template-columns: 1fr 1fr;
-  }
-  
-  .testimonials-subtitle {
-    font-size: 1.875rem;
-  }
-  
-  .testimonials-title {
-    font-size: 1.875rem;
   }
   
   .testimonials-section {

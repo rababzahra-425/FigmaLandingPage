@@ -1,4 +1,8 @@
 /* index.css */
+html {
+  scroll-behavior: smooth;
+}
+
 :root {
   font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
   line-height: 1.5;
@@ -10,6 +14,13 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scaling design for large and 4K displays */
+@media (min-width: 1440px) {
+  :root {
+    font-size: clamp(16.5px, 1.15vw, 48px); /* Continuous fluid scaling for ultra-wide & 4K+ displays */
+  }
 }
 
 body {
@@ -31,3 +42,4 @@ a {
   color: inherit;
   text-decoration: none;
 }
+

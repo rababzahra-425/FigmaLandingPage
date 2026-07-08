@@ -10,7 +10,7 @@
 .about-container {
   position: relative;
   z-index: 10;
-  max-width: 1200px;
+  max-width: 75rem; /* 1200px */
   margin-left: auto;
   margin-right: auto;
   display: grid;
@@ -32,7 +32,7 @@
 .about-image-group {
   position: relative;
   width: 100%;
-  max-width: 440px;
+  max-width: 27.5rem; /* 440px */
 }
 
 .about-main-img {
@@ -68,7 +68,7 @@
 
 /* Content Column */
 .about-content {
-  max-width: 520px;
+  max-width: 32.5rem; /* 520px */
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -76,7 +76,7 @@
 
 .about-subtitle {
   font-family: 'Hind Vadodara', sans-serif;
-  font-size: 2.8rem;
+  font-size: clamp(2rem, 4.5vw, 2.8rem); /* Fluid typography */
   font-weight: 700;
   color: #331b3b;
   margin-top: 0;
@@ -85,7 +85,7 @@
 
 .about-title {
   font-family: 'Hind Vadodara', sans-serif;
-  font-size: 2.1rem;
+  font-size: clamp(1.5rem, 3vw, 2.1rem); /* Fluid typography */
   font-weight: 400;
   color: #331b3b;
   margin-top: 0;
@@ -138,13 +138,5 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-  }
-
-  .about-subtitle {
-    font-size: 2.2rem;
-  }
-
-  .about-title {
-    font-size: 1.6rem;
   }
 }

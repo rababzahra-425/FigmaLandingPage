@@ -9,7 +9,7 @@
 }
 
 .navbar-container {
-  max-width: 1200px;
+  max-width: 75rem; /* 1200px */
   margin-left: auto;
   margin-right: auto;
   display: flex;
@@ -32,7 +32,7 @@
   color: #331b3b;
   text-decoration: none;
   position: relative;
-  padding-bottom: 2px;
+  padding-bottom: 0.125rem;
   opacity: 0.8;
   transition: opacity 0.2s ease;
 }
@@ -49,15 +49,15 @@
   content: "";
   position: absolute;
   left: 0;
-  bottom: -2px;
+  bottom: -0.125rem;
   width: 100%;
-  height: 3px;
+  height: 0.1875rem;
   background-color: #f4b400;
 }
 
 .navbar-logo {
   font-family: 'Playfair Display', Georgia, serif;
-  font-size: 24px;
+  font-size: 1.5rem; /* 24px */
   font-weight: 700;
   color: #331b3b;
   flex: 1;

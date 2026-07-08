@@ -59,6 +59,17 @@ const InstagramIcon = (props) => (
 );
 
 export default function Navbar() {
+  const handleScroll = (e, href) => {
+    if (href.startsWith("#")) {
+      e.preventDefault();
+      const targetId = href.substring(1);
+      const element = document.getElementById(targetId);
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth" });
+      }
+    }
+  };
+
   return (
     <header className="navbar-header">
       <div className="navbar-container">
@@ -69,6 +80,7 @@ export default function Navbar() {
               key={link.name}
               href={link.href}
               className={`nav-link ${link.active ? "active" : ""}`}
+              onClick={(e) => handleScroll(e, link.href)}
             >
               {link.name}
             </a>

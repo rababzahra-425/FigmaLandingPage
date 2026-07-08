@@ -26,7 +26,8 @@
 .hero-container {
   position: relative;
   z-index: 10;
-  max-width: 1200px;
+  max-width: 75rem;
+  /* 1200px */
   margin-left: auto;
   margin-right: auto;
   display: grid;
@@ -38,31 +39,20 @@
 }
 
 .hero-content {
-  max-width: 580px;
+  max-width: 36.25rem;
+  /* 580px */
 }
 
 .hero-title {
   font-family: 'Hind Vadodara', sans-serif;
-  font-size: 5rem;
+  font-size: clamp(3rem, 6.5vw, 5.4rem);
+  /* Fluid font-size scaling beautifully up to 4K displays */
   font-weight: 700;
-  line-height: 1.1;
+  line-height: 1.05;
   color: #331b3b;
   margin-top: 0;
   margin-bottom: 2rem;
-  letter-spacing: -0.01em;
-  width: 498;
-  height: 261;
-  top: 233px;
-  left: 50px;
-  angle: 0 deg;
-  opacity: 1;
-  font-family: Hind Vadodara;
-  font-weight: 300;
-  font-size: 87px;
-  leading-trim: NONE;
-  line-height: 100%;
-  letter-spacing: -1%;
-
+  letter-spacing: -0.02em;
 }
 
 .hero-description {
@@ -71,7 +61,8 @@
   color: #6b6375;
   line-height: 1.7;
   margin-bottom: 3rem;
-  max-width: 440px;
+  max-width: 27.5rem;
+  /* 440px */
 }
 
 .hero-btn {
@@ -104,7 +95,8 @@
 .hero-image-group {
   position: relative;
   width: 100%;
-  max-width: 460px;
+  max-width: 28.75rem;
+  /* 460px */
 }
 
 .hero-main-img {
@@ -155,11 +147,8 @@
   }
 
   .hero-description {
-    max-width: 500px;
-  }
-
-  .hero-title {
-    font-size: 4rem;
+    max-width: 31.25rem;
+    /* 500px */
   }
 
   .hero-bg-curve {
@@ -169,12 +158,13 @@
 }
 
 @media (max-width: 576px) {
-  .hero-title {
-    font-size: 3rem;
-  }
-
   .hero-section {
     padding-top: 8rem;
     padding-bottom: 4rem;
+  }
+
+  .hero-title {
+    font-size: clamp(1.8rem, 6.5vw, 5.4rem);
+    margin-top: 30px;
   }
 }
